@@ -278,12 +278,11 @@ https://starsportshindiii.pages.dev/index.m3u8
 https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8
 
 #EXTINF:-1 ,Zee Bollywood
-https://stream.ottplus.live/live/zee_bollywood_abr/index.m3u8
-
+https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 #EXTINF:-1 tvg-name="Sony Television" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Television
 
 #EXTINF:-1 tvg-name="Sony Television HD" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Television HD
-https://stream.ottplus.live/live/sony_ent_hd_abr/index.m3u8
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:colorssuper1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 
 
 
