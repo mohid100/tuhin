@@ -12,7 +12,7 @@ https://nkafmbewiff.gpcdn.net/tile_1/1080p.m3u8
 #EXTINF:-1 tvg-logo="https://dl.dropbox.com/s/puf12xv5flgbnz5/channel24_bd.png" group-title="* BDIX19",CHANNEL 24
 
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="BANGLA",Star News
-
+https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MmhxR5E.png" group-title="Bangla",21.Channel 24 HD
 
 #EXTINF:-1 tvg-logo="https://dl.dropbox.com/s/4ldi1dp09s8o6bm/atn_news_bd.png" group-title="* BDIX19",ATN NEWS
@@ -135,7 +135,7 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ZKvL8QG/Picsart-23-07-13-01-14-17-172.png" group-title="INDIAN CHANNELS",STAR JALSHA HD
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/8/83/Colors_Bangla_HD_%282016-present%29.png/revision/latest?" group-title="INDI CHANNELS",COLORS BANGLA HD
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/8/83/Colors_Bangla_HD_%282016-present%29.png/reANvision/latest?" group-title="INDI CHNELS",COLORS BANGLA HD
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Y4RP5h66/Sananda-TV-logo-2011.webp" group-title="INDIAN CHANNELS",Sananda TV
 
@@ -219,7 +219,7 @@ https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_360p/chunks.
 #EXTINF:-1 ,EPICBHOJPURI
 https://mumt01.tangotv.in/O5aw8Zn3EPICBHOJPURI/index.m3u8
 #EXTINF:-1 ,MONORONJON BHOJPURI
-
+https://fslivetv.usergamil15.workers.dev/api/proxy-stream?fmt=m3u8&pt=eyJ2IjoxLCJzIjoic3RyZWFtIiwidWgiOiJsMFI4UDJhX2tUWFdVeFJFMmg1eXY3SDNOQVFzT2lKMFpKTkxQeDd3aGtBIiwiZSI6IkI1NVpVMkNCd2dCM1JhbDVuWlRNc24zbWRSQXNfSzIxUzRtRkdwSUptMEF0dmxlQmE0WG15YkQwN3hiUDVycVQxTkdwdjFUWjYxaE50QTRWODItUGxXOFVKdkhNNENabmozc3daMEdqUHBqbjlMYWJnLXVaaXI5Qnl5dU5UOXR0MDhxTk90VEJlMXZhckh0ZU1PcG1CNWd4UE9NbHdHM0VhdzRpWWJzYVRna3NkTFFnS1hrc01hWkQxazFjVmI2ZkpjXzZicC1IU2pXMnpNeDV2eXVfMFB1a2NSUDBqMHZodHpVVkk4U2ZYZ3hmV19kaUl4WXgwQ1hkRXQ5VnlWQ2lMZjR3X2FlektyUE9HWGlyQlRZNFkyQVltOF9zd2tKZllQdUlfMkkiLCJpYXQiOjE3OTgxNzMxNjEsImV4cCI6MTc5ODE3NDk2MX0.DSxks4CqatllhkMwxLRLnAm5_-W8QTeTbrcpwd2yGxM
 
 #EXTINF:-1 group-title="India" tvg-id="DDNational.in@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2a/Ddnational2023.png",ENT | DD National HD
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8
@@ -230,32 +230,42 @@ https://d3eyhgoylams0m.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91e
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/KS6x-JQBv9knK3AHwDZy/posters/6594d216-aaca-4eee-b6f5-bbc6b80feb15.webp" group-title="DOCUMENTARY",Discovery Bangla
-
+https://tvsen6.aynaott.com/srbynsrusnsytsrytyt/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.tsbi.in/wp-content/uploads/2020/10/Webp.net-resizeimage.png" group-title="Hindi",&PICTURES
-
+https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8
 #EXTINF:-1 tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-zeecinemahd/list/09zeecinemahdzeecinemahd.jpg" group-title="Hindi",Zee Cinema
+https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_t4tm1xp7lv5fd9z.m3u8
+#EXTINF:-1 group-title="Movies" tvg-id="AMCTriller" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/36/AMC_2016.svg",EN | zee_bollywood
+https://fslivetv.usergamil15.workers.dev/api/proxy-stream?fmt=m3u8&pt=eyJ2IjoxLCJzIjoic3RyZWFtIiwidWgiOiJTVy1FQ2JpTjFXU0VyN1RGSGwtck1mR1BJTHZHLXBtWWVOWTZNeWl2VEY0IiwiZSI6Ilpxd0FlbS1UcnR0ZV9jUnM1VWQ3SnoxcmpQYVliOXFBS0tMVW1fNnFYMUNvcW9VUFo2bGJkdXVjdkpMcEdabHVjTzNkU2tMVWNfUlVNM2wtS2h4TzdaUFh5T2ZHQmd4SkdnMFp1NW54MkdUYXZkTDRQei0xWUFYc2RnQm5qMmtYdVcxWXNFaHpsZl9La2t0YTQwRkFVUjY3OVVFWnJwMkhzcUxtdTJKMWl3cFpHMEZPMEpYRzFPNF85Uk82LS1uZE5odjdUM1lLdi1YZHpKamdjVkl3VGh2c3YzR19uLTZIdTFFSWxRRHJQWGkxX1lqVWVxME1yTFdib3AtOEVCTEZybE40Rk8wNlhiVlJQMjctWlBMX0JCU3RrOTEtclNFaDZHUk5Yc3RKaEIxQ2tTU1lyU19XX0xEbWkxUE91dFh2LVFOV3lNQUdCbExyUmJHSGo5RFVXRktZdkdLdUVNa1ZTaXBhZ0pHTThyazdMNnVpWGdfcDBSZWJuajAwLWhDeEJfMVpoTkVPb3ZwdWR4ZDR1WldpRjVEdWdFTE9DcVJtc3ZUdjRyWmZGdEJXbnROSXd6d29qeS1XTjBBQUhTQ0haZGVlRXlzYnl3QUF6RlY1UlhDYkZBQWdtZXBwSDJadENMOWZnb2dhWnhwVTM2bVFrLTJVMEpObHVqTmZXeVA4QnRqa1dmbTg5eTdnVmM0dE9sWm5nR2lCZFl3eW4xUVo1NFNhclAxYTY3cnNYd2RmWmdGUFlRYnFCUTZtSnBOZmZkR3B6SUdORV8xcGlOYm1ESnM4ZEt1MDBGTGpoZTMtSU9Pa1NqR2J6ZmpFdjRPN1AwUFhfeWVIM2tUeG5HUEhfcmZYc2tfYV9nd1ZlNjBaWmR0QmJnMUxQbGg4YXRSNUZmYzl4b0MzRzFyM1RFUHFzZzRlYzN3R2JHdmR3SllfMjUzdWdHZm8zOFlIcktkNVU0M1JWTEJ0Tl9yMWQzeWVRYkFBWGhaeFF3IiwiaWF0IjoxNzk4MTcyNzMwLCJleHAiOjE3OTgxNzQ1MzB9.XoqZS6SlXKyQEgYM89G3j1Gr5OSQl_A260Z82JZvXYM
 
+#EXTINF:-1 tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-zeecinemahd/list/09zeecinemahdzeecinemahd.jpg" group-title="Hindi",Zee action
+https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8
+#EXTINF:-1 tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-zeecinemahd/list/09zeecinemahdzeecinemahd.jpg" group-title="Hindi",Zee caf
+https://drk6xq0vhn.gpcdn.net/hls/zee_caf%C3%A9_f4rn9wp5kx2tm7v.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Sony_MAX.svg/1200px-Sony_MAX.svg.png" group-title="Hindi",SONY MAX HD
-
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Sony_MAX.svg/1200px-Sony_MAX.svg.png" group-title="Hindi",SONY MAX sD
+https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
+#EXTINF:-1 ,ALLTIMEMOVIES
+https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="Movies" tvg-id="Superrix HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770348388925.png",EN | Superrix HD
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
 
 #EXTINF:-1 group-title="India" tvg-id="B4UMovies.in" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/B4U_MOVIES_2014.png",MOV | B4U Movies India
-
+https://drk6xq0vhn.gpcdn.net/hls/b4u_movies.m3u8
 #EXTINF:-1 group-title="India" tvg-id="GoldminesMovies.in" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/50/Goldmines_old_logo.jpg",MOV | Goldmines Movies
-
+https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 #EXTINF:-1 group-title="India" tvg-id="GoldminesMovies.in" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/50/Goldmines_old_logo.jpg",MOV | Goldmines Movies2
-
+https://d2tiq0lnb179mp.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gp7rpz72nscfl/TMC_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf&pb_type=pb-gp7rpz72nscfl_cloudfront_mediatailor
 #EXTINF:-1 group-title="India" tvg-id="GoldminesMovies.in" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/50/Goldmines_old_logo.jpg",MOV | Goldmines Movies3
-
+https://tvsen3.aynaott.com/jTqkTE8W/index.m3u8
 #EXTINF:-1 group-title="India" tvg-id="South Station" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20250625T011531SQUARE.png",MOV | South Station
 https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
 #EXTINF:-1 group-title="India" tvg-id="YRFMusic.in" tvg-logo="https://a.jsrdn.com/hls/23146/yrf-music/logo_20240322_175611_70.png",MU | YRF Music
 https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
 #EXTINF:-1 group-title="India" tvg-id="BollywoodMasala.in" tvg-logo="https://a.jsrdn.com/hls/23142/bollywood-masala/logo_20240213_192946_70.png",ENT | Bollywood Masala
 https://sofast-lg.vgcdn.net/sofastplayout/751631cf-7a0d-356e-676e-b84cfec03391_0_HLS/manifest.m3u8
-#EXTINF:-1 group-title="Movies" tvg-id="AMCTriller" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/36/AMC_2016.svg",EN | zee_bollywood
-
 
 #EXTINF:-1 group-title="Movies" tvg-id="amgtv.us" tvg-logo="https://img1.wsimg.com/isteam/ip/f5ca61b0-4924-46b3-93d1-5961808d44f6/Home%20no%20vignette%20low_Half2.jpg",EN | AMG TV (Classic)
 https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/chunklist.m3u8
@@ -272,11 +282,10 @@ https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/ts-eu-w
 https://mediapackage-ms-source.fullscreen.nz/index.m3u8
 
 #EXTINF:-1 group-title="Movies" tvg-id="Screem" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770312098339.png",EN | Screem
+https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8
 
 #EXTINF:-1 group-title="Movies" tvg-id="Sparkle Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBAJ400042T1_20250107T025804SQUARE.png",EN | Sparkle Movies
-https://61fc4f1a40a342daa23f92141853b7b4.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-gb_SparkleMovies/playlist.m3u8?ads.wurl_channel=1019&ads.wurl_name=SparkleMovies&ads.coppa=0&ads.psid=%7BPSID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D
-#EXTINF:-1 group-title="Movies" tvg-id="Superrix HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770348388925.png",EN | Superrix HD
-
+https://61fc4f1a40a342daa23f92141853b7b4.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-gb_SparkleMovies/playlist.m3u8?ads.wurl_channel=1019&ads.wurl_name=SparkleMovies&ads.coppa=0&ads.psid=%7BPSID%7D&ads.targeTRtopt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_SING%7D
 
 #EXTINF:-1 group-title="Educational" tvg-id="CGTNDocumentary.cn" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/24/CGTN_Documentary.svg",CGTN Documentary
 https://0472.org/hls/cgtnd.m3u8
@@ -297,9 +306,9 @@ https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.clo
 
 #EXTINF:-1 ,Zee Bollywood
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
-#EXTINF:-1 tvg-name="Sony Television" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Television
 
-#EXTINF:-1 tvg-name="Sony Television HD" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Television HD
+
+
   
 
 
