@@ -172,7 +172,7 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/56e54462053b1b278b80b532c89c01f17e360fd5/Sony%20TV.png" group-title="HINDI",Sony entertainment tv
 https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8
 #EXTINF:-1 tvg-name="HUM TV" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",HUM TV1
-https://fslivetv.usergamil15.workers.dev/api/proxy-stream?fmt=m3u8&pt=eyJ2IjoxLCJzIjoic3RyZWFtIiwidWgiOiItT2dRUng2TXV0U0dWbk1tNGJBMHpiYTVwcjdMeGw0dDN6aVh6MTY5RnRzIiwiZSI6Im1Zd28zMFhaMGU3b25SZ05Vdm9keFNtMzR2eTNMNV9KTUxMRVpfWXE1ckhuNVlJZ1diMXgxYnBNTEljZ2ZpS3N2QVJvMXNGdWRiUUxWSVRZU1BiQ1FfcHp6MS00b2dsdUptd01USTIyMGdZRDV2SDhJU05NLUlSdEdRIiwiaWF0IjoxNzk4MTY5NDM1LCJleHAiOjE3OTgxNzEyMzV9.h44Bdx9y4t6FHqaxDREwmVuahuw44k9pKhhBawxV7MM
+
 #EXTINF:-1 tvg-name="HUM TV" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",HUM TV2
 https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8
 #EXTINF:-1 tvg-name="HUM TV" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",HUM TV3
@@ -194,7 +194,7 @@ https://drk6xq0vhn.gpcdn.net/hls/and_tv_hd_s6vz2lp9tw5nm3k.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8
 
 #EXTINF:-1 tvg-name="DD BANGLA" tvg-logo="https://sunplex.net/iptv/logo/dd-bangla.jpg" group-title="",shah tv
-
+https://tvsen6.aynaott.com/srbynsrusnsytsrytyt/index.m3u8
 #EXTINF:-1 group-title="India" tvg-id="ShemarooTV.in@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/Shemaroo_TV.svg",ENT | Shemaroo TV
 https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist.m3u8
 
@@ -216,7 +216,6 @@ https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_360p/chunks.
 #EXTINF:-1 ,EPICBHOJPURI
 https://mumt01.tangotv.in/O5aw8Zn3EPICBHOJPURI/index.m3u8
 #EXTINF:-1 ,MONORONJON BHOJPURI
-https://fslivetv.usergamil15.workers.dev/api/proxy-stream?fmt=m3u8&pt=eyJ2IjoxLCJzIjoic3RyZWFtIiwidWgiOiJsMFI4UDJhX2tUWFdVeFJFMmg1eXY3SDNOQVFzT2lKMFpKTkxQeDd3aGtBIiwiZSI6IkI1NVpVMkNCd2dCM1JhbDVuWlRNc24zbWRSQXNfSzIxUzRtRkdwSUptMEF0dmxlQmE0WG15YkQwN3hiUDVycVQxTkdwdjFUWjYxaE50QTRWODItUGxXOFVKdkhNNENabmozc3daMEdqUHBqbjlMYWJnLXVaaXI5Qnl5dU5UOXR0MDhxTk90VEJlMXZhckh0ZU1PcG1CNWd4UE9NbHdHM0VhdzRpWWJzYVRna3NkTFFnS1hrc01hWkQxazFjVmI2ZkpjXzZicC1IU2pXMnpNeDV2eXVfMFB1a2NSUDBqMHZodHpVVkk4U2ZYZ3hmV19kaUl4WXgwQ1hkRXQ5VnlWQ2lMZjR3X2FlektyUE9HWGlyQlRZNFkyQVltOF9zd2tKZllQdUlfMkkiLCJpYXQiOjE3OTgxNzMxNjEsImV4cCI6MTc5ODE3NDk2MX0.DSxks4CqatllhkMwxLRLnAm5_-W8QTeTbrcpwd2yGxM
 
 #EXTINF:-1 group-title="India" tvg-id="DDNational.in@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2a/Ddnational2023.png",ENT | DD National HD
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8
@@ -224,18 +223,17 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/in
 https://cdn-1.pishow.tv/live/10/master.m3u8
 https://d3eyhgoylams0m.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/ed7bd2c7-8d10-4051-b397-2f6b90f99acb/20c8ad14-a158-4a42-8889-e032d070856e/2.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/KS6x-JQBv9knK3AHwDZy/posters/6594d216-aaca-4eee-b6f5-bbc6b80feb15.webp" group-title="DOCUMENTARY",Discovery
-
+https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/KS6x-JQBv9knK3AHwDZy/posters/6594d216-aaca-4eee-b6f5-bbc6b80feb15.webp" group-title="DOCUMENTARY",Discovery Bangla
-https://tvsen6.aynaott.com/srbynsrusnsytsrytyt/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.tsbi.in/wp-content/uploads/2020/10/Webp.net-resizeimage.png" group-title="Hindi",&PICTURES
 https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8
 #EXTINF:-1 tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-zeecinemahd/list/09zeecinemahdzeecinemahd.jpg" group-title="Hindi",Zee Cinema
 https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_t4tm1xp7lv5fd9z.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="AMCTriller" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/36/AMC_2016.svg",EN | zee_bollywood
-https://fslivetv.usergamil15.workers.dev/api/proxy-stream?fmt=m3u8&pt=eyJ2IjoxLCJzIjoic3RyZWFtIiwidWgiOiJTVy1FQ2JpTjFXU0VyN1RGSGwtck1mR1BJTHZHLXBtWWVOWTZNeWl2VEY0IiwiZSI6Ilpxd0FlbS1UcnR0ZV9jUnM1VWQ3SnoxcmpQYVliOXFBS0tMVW1fNnFYMUNvcW9VUFo2bGJkdXVjdkpMcEdabHVjTzNkU2tMVWNfUlVNM2wtS2h4TzdaUFh5T2ZHQmd4SkdnMFp1NW54MkdUYXZkTDRQei0xWUFYc2RnQm5qMmtYdVcxWXNFaHpsZl9La2t0YTQwRkFVUjY3OVVFWnJwMkhzcUxtdTJKMWl3cFpHMEZPMEpYRzFPNF85Uk82LS1uZE5odjdUM1lLdi1YZHpKamdjVkl3VGh2c3YzR19uLTZIdTFFSWxRRHJQWGkxX1lqVWVxME1yTFdib3AtOEVCTEZybE40Rk8wNlhiVlJQMjctWlBMX0JCU3RrOTEtclNFaDZHUk5Yc3RKaEIxQ2tTU1lyU19XX0xEbWkxUE91dFh2LVFOV3lNQUdCbExyUmJHSGo5RFVXRktZdkdLdUVNa1ZTaXBhZ0pHTThyazdMNnVpWGdfcDBSZWJuajAwLWhDeEJfMVpoTkVPb3ZwdWR4ZDR1WldpRjVEdWdFTE9DcVJtc3ZUdjRyWmZGdEJXbnROSXd6d29qeS1XTjBBQUhTQ0haZGVlRXlzYnl3QUF6RlY1UlhDYkZBQWdtZXBwSDJadENMOWZnb2dhWnhwVTM2bVFrLTJVMEpObHVqTmZXeVA4QnRqa1dmbTg5eTdnVmM0dE9sWm5nR2lCZFl3eW4xUVo1NFNhclAxYTY3cnNYd2RmWmdGUFlRYnFCUTZtSnBOZmZkR3B6SUdORV8xcGlOYm1ESnM4ZEt1MDBGTGpoZTMtSU9Pa1NqR2J6ZmpFdjRPN1AwUFhfeWVIM2tUeG5HUEhfcmZYc2tfYV9nd1ZlNjBaWmR0QmJnMUxQbGg4YXRSNUZmYzl4b0MzRzFyM1RFUHFzZzRlYzN3R2JHdmR3SllfMjUzdWdHZm8zOFlIcktkNVU0M1JWTEJ0Tl9yMWQzeWVRYkFBWGhaeFF3IiwiaWF0IjoxNzk4MTcyNzMwLCJleHAiOjE3OTgxNzQ1MzB9.XoqZS6SlXKyQEgYM89G3j1Gr5OSQl_A260Z82JZvXYM
-
+https://d2tiq0lnb179mp.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gp7rpz72nscfl/TMC_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf&pb_type=pb-gp7rpz72nscfl_cloudfront_mediatailor
 #EXTINF:-1 tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-zeecinemahd/list/09zeecinemahdzeecinemahd.jpg" group-title="Hindi",Zee action
 https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8
 #EXTINF:-1 tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-zeecinemahd/list/09zeecinemahdzeecinemahd.jpg" group-title="Hindi",Zee caf
@@ -254,7 +252,7 @@ https://drk6xq0vhn.gpcdn.net/hls/b4u_movies.m3u8
 #EXTINF:-1 group-title="India" tvg-id="GoldminesMovies.in" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/50/Goldmines_old_logo.jpg",MOV | Goldmines Movies
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 #EXTINF:-1 group-title="India" tvg-id="GoldminesMovies.in" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/50/Goldmines_old_logo.jpg",MOV | Goldmines Movies2
-https://d2tiq0lnb179mp.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gp7rpz72nscfl/TMC_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf&pb_type=pb-gp7rpz72nscfl_cloudfront_mediatailor
+
 #EXTINF:-1 group-title="India" tvg-id="GoldminesMovies.in" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/50/Goldmines_old_logo.jpg",MOV | Goldmines Movies3
 https://tvsen3.aynaott.com/jTqkTE8W/index.m3u8
 #EXTINF:-1 group-title="India" tvg-id="South Station" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20250625T011531SQUARE.png",MOV | South Station
