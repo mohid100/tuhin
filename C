@@ -175,7 +175,13 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:colorssuper1.smil/playlist.m3u
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/56e54462053b1b278b80b532c89c01f17e360fd5/Sony%20TV.png" group-title="HINDI",Sony entertainment tv
 #EXTINF:-1 tvg-name="HUM TV" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",HUM TV
 https://fslivetv.usergamil15.workers.dev/api/proxy-stream?fmt=m3u8&pt=eyJ2IjoxLCJzIjoic3RyZWFtIiwidWgiOiItT2dRUng2TXV0U0dWbk1tNGJBMHpiYTVwcjdMeGw0dDN6aVh6MTY5RnRzIiwiZSI6Im1Zd28zMFhaMGU3b25SZ05Vdm9keFNtMzR2eTNMNV9KTUxMRVpfWXE1ckhuNVlJZ1diMXgxYnBNTEljZ2ZpS3N2QVJvMXNGdWRiUUxWSVRZU1BiQ1FfcHp6MS00b2dsdUptd01USTIyMGdZRDV2SDhJU05NLUlSdEdRIiwiaWF0IjoxNzk4MTY5NDM1LCJleHAiOjE3OTgxNzEyMzV9.h44Bdx9y4t6FHqaxDREwmVuahuw44k9pKhhBawxV7MM
+#EXTINF:-1 tvg-name="HUM TV" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",HUM TV2
+https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8
+#EXTINF:-1 tvg-name="HUM TV" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",HUM TV3
+https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
+
 #EXTINF:-1 ,ZEE Tv
+
 
 #EXTINF:-1 ,STAR PLUS
 #EXTINF:-1 ,AND TV
